@@ -3,7 +3,7 @@ import 'package:auto_size_text/auto_size_text.dart';
  import 'package:flutter/material.dart';
  import 'package:flutter_riverpod/flutter_riverpod.dart';
  import 'package:moviesapp/UI/theme/theme.dart';
- import 'package:moviesapp/UI/screens/genres/genre_search_row.dart';
+//  import 'package:moviesapp/UI/screens/genres/genre_search_row.dart';
  // 1
  class GenreState {
  final String genre;
@@ -36,7 +36,9 @@ ConsumerState<GenreSection> {
   @override
   Widget build(BuildContext context) {
      final genreChips = getGenreChips();
-    return (
+   return SliverList(
+ delegate: SliverChildListDelegate(
+ [
       
      ExpansionPanelList(
       expandIconColor: Colors.white,
@@ -111,7 +113,8 @@ context, int index) {
         )
       ],
  )
-    );
+ ]));
+
   }
 
    List<Widget> getGenreChips() {
