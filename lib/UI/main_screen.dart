@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moviesapp/UI/screens/genres/genre_screen.dart';
 import 'package:moviesapp/UI/screens/home_screen.dart';  
 import 'package:material_symbols_icons/symbols.dart';
+import '../UI/screens/videos/video_page.dart';
  class MainScreen extends StatefulWidget {
 const MainScreen({super.key});
  @override
@@ -16,7 +17,7 @@ _MainScreenState();
  super.initState();
  screens.add(const HomeScreen());
  screens.add(const  GenreScreen());
- screens.add(const Placeholder());
+ screens.add(const VideoPage('QwW5RD02uJo'));
  }
 
   @override
